@@ -11,6 +11,13 @@ Kontak: reconstudioworks@gmail.com
 - Google Play dapat memberi pengembang statistik gabungan dan laporan crash sesuai kebijakan Google.
 - Jika iklan atau analitik ditambahkan, halaman ini diperbarui sebelum versi tersebut dirilis.
 
+## Tombol Kritik & saran (mulai versi 0.1.2)
+
+- Tombol ini membuka formulir Google di browser HP kamu.
+- Yang kamu tulis di sana dikirim ke pengembang lewat Google Forms, sesuai kebijakan privasi Google.
+- Formulir tidak meminta nama atau email. Hanya versi game yang terisi otomatis.
+- Jangan tulis data pribadi di formulir.
+
 ---
 
 # Privacy Policy, Juragan Baju Simulator
@@ -25,3 +32,10 @@ Contact: reconstudioworks@gmail.com
 - To delete your data, clear the app's data or uninstall the game. Android backups are managed in your Google account settings.
 - Google Play may give the developer combined statistics and crash reports under Google's policies.
 - If ads or analytics are added, this page is updated before that version is released.
+
+## Feedback button (from version 0.1.2)
+
+- The button opens a Google Form in your phone's browser.
+- What you type there is sent to the developer through Google Forms, under Google's privacy policy.
+- The form does not ask for your name or email. Only the game version is filled in automatically.
+- Do not write personal data in the form.
