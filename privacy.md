@@ -15,6 +15,7 @@ Kontak: reconstudioworks@gmail.com
 - Data dikirim secara terenkripsi.
 - Game ini ditujukan untuk usia 13 tahun ke atas.
 - Progres permainan disimpan di perangkat kamu. Jika cadangan Android aktif, Android dapat menyalinnya ke akun Google kamu. Pengembang tidak dapat mengaksesnya. Untuk menghapusnya, hapus data aplikasi atau uninstall game.
+- Pembelian Bebas Iklan diproses Google Play; kami tidak menerima data kartu, hanya status pembelian.
 - Google Play dapat memberi pengembang statistik gabungan dan laporan crash sesuai kebijakan Google.
 - Untuk pertanyaan atau permintaan penghapusan data, hubungi email di atas.
 
@@ -44,6 +45,7 @@ Contact: reconstudioworks@gmail.com
 - Data is encrypted in transit.
 - The game is for ages 13 and over.
 - Game progress is saved on your device. If Android backup is on, Android may copy it to your Google account. The developer cannot access it. To delete it, clear the app's data or uninstall the game.
+- The Bebas Iklan (ad-free) purchase is processed by Google Play; we do not receive card data, only the purchase status.
 - Google Play may give the developer combined statistics and crash reports under Google's policies.
 - For questions or data deletion requests, use the email above.
 
