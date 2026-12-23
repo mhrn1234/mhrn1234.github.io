@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kang Bo Chil, games from Indonesia</title>
-<meta name="description" content="Kang Bo Chil makes AI-assisted games in Indonesia: Juragan Baju Simulator for Android and Life of Salaryman for the browser.">
+<meta name="description" content="Kang Bo Chil makes AI-assisted games in Indonesia: Juragan Baju Simulator for Android, Life of Salaryman for the browser, and Isekai Nusantara, coming soon.">
 <link rel="canonical" href="https://mhrn1234.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kang Bo Chil, games from Indonesia">
@@ -42,10 +42,10 @@ h1{font-size:clamp(42px,6.2vw,82px)}
 .intro p{font-size:19px}
 
 /* the two works, same frame */
-.works{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .works a{text-decoration:none}
 .works img{aspect-ratio:4/3;object-fit:cover}
-.works div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;padding-top:14px}
+.works div{display:grid;gap:2px;padding-top:14px}
 .works strong{font-size:22px;font-weight:800;letter-spacing:-.015em}
 .works span{color:var(--soft)}
 
@@ -84,6 +84,12 @@ input[type=range]{width:100%;height:44px;margin:8px 0 0;accent-color:var(--ink);
 .picks button[aria-pressed=true],.picks button:hover{background:var(--ink);color:#fff}
 .reply{min-height:3.1em;font-weight:600}
 
+/* opening pages of the game that is still in the making */
+.strip{list-style:none;margin:clamp(28px,3.6vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.strip img{aspect-ratio:3/4;object-fit:cover}
+.strip p{margin-top:12px;font-weight:600;line-height:1.35}
+.soon{display:inline-block;margin-top:24px;padding:12px 20px;background:var(--sun);font-weight:700}
+
 .end{margin-top:clamp(64px,9vw,128px);background:var(--sun);padding-top:clamp(48px,6vw,80px)}
 .end .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 48px;align-items:end}.end .in>*{padding-bottom:32px}.end .peek{width:clamp(180px,22vw,290px);padding:0}
 .end .about{border:0;padding:0;align-items:end}
@@ -97,6 +103,7 @@ input[type=range]{width:100%;height:44px;margin:8px 0 0;accent-color:var(--ink);
   .intro,.about,.try,.shots{grid-template-columns:minmax(0,1fr)}
   .works{gap:28px}.works{grid-template-columns:minmax(0,1fr)}
   .end .in{grid-template-columns:minmax(0,1fr)}.end .peek{justify-self:end;margin-top:-40px}
+  .strip{grid-template-columns:1fr 1fr;gap:24px 14px}
   .try{gap:0}.see{min-height:320px}
   .try .do{padding-bottom:20px}
   .see .cut{height:78%}#juragan .see{min-height:350px}#juragan .say{top:4px}
@@ -112,12 +119,13 @@ input[type=range]{width:100%;height:44px;margin:8px 0 0;accent-color:var(--ink);
 <main class="in">
 <section class="intro">
   <h1><span data-l="en">Small games about making it to <span class="pay">payday<svg viewBox="0 0 100 60" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M58 4C24 1 2 14 3 32c1 17 24 25 50 24 27-1 45-11 44-28C96 12 72 4 40 7"/></svg></span></span><span data-l="id">Game kecil soal bertahan sampai <span class="pay">gajian<svg viewBox="0 0 100 60" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M58 4C24 1 2 14 3 32c1 17 24 25 50 24 27-1 45-11 44-28C96 12 72 4 40 7"/></svg></span></span></h1>
-  <p data-l="en">Kang Bo Chil is a small game studio in Indonesia, and its games are made with AI assistance. In one game you run the shop that gets busy on payday. In the other, you're the one waiting for it.</p>
-  <p data-l="id">Kang Bo Chil itu studio game kecil di Indonesia, dan game-gamenya dibuat dengan bantuan AI. Di satu game, kamu punya toko yang ramai pas gajian. Di game lainnya, kamu yang nunggu gajian.</p>
+  <p data-l="en">Kang Bo Chil is a small game studio in Indonesia, and its games are made with AI assistance. In one game you run the shop that gets busy on payday. In another, you're the one waiting for it. In the next, you miss the last train home and wake up in a rice field.</p>
+  <p data-l="id">Kang Bo Chil itu studio game kecil di Indonesia, dan game-gamenya dibuat dengan bantuan AI. Di satu game, kamu punya toko yang ramai pas gajian. Di game lainnya, kamu yang nunggu gajian. Di game berikutnya, kamu ketinggalan kereta terakhir dan bangun di sawah.</p>
 </section>
 <section class="works" id="work">
   <a href="#juragan"><img src="img/jb_cover.webp" width="1400" height="1050" alt="The two-floor clothes shop from Juragan Baju Simulator"><div><strong>Juragan Baju Simulator</strong><span>Android, 2026</span></div></a>
   <a href="#salaryman"><img src="img/ls_cover.webp" width="956" height="717" alt="A new employee stands in an office doorway as people rush past"><div><strong>Life of Salaryman</strong><span>Browser, 2026</span></div></a>
+  <a href="#isekai"><img src="img/in_cover.webp" width="600" height="450" alt="A lost office worker meets a food cart owner beside the rice fields at sunset"><div><strong>Isekai Nusantara</strong><span data-l="en">Coming soon</span><span data-l="id">Segera hadir</span></div></a>
 </section>
 
 <article class="case" id="juragan">
@@ -172,6 +180,25 @@ input[type=range]{width:100%;height:44px;margin:8px 0 0;accent-color:var(--ink);
     </div>
     <p class="reply" id="reply" aria-live="polite"></p>
   </div><div class="see"><img src="img/ls_boss.webp" alt="The boss takes the report with a frown" loading="lazy"><p class="say">“Ok.”</p></div></div>
+</article>
+
+<article class="case" id="isekai">
+  <div class="about"><div>
+    <h2>Isekai Nusantara</h2>
+    <p data-l="en">An office worker falls asleep at the station and wakes up in a Java that isn't quite the one they know. Mbok Sari leaves them in charge of her food cart. They run it, grow it, and look for a way home.</p>
+    <p data-l="id">Seorang karyawan ketiduran di stasiun, lalu bangun di tanah Jawa yang bukan Jawa yang dia kenal. Mbok Sari menitipkan angkringannya. Sekarang dia harus jualan, membesarkan warung, dan cari jalan pulang.</p>
+    <p class="soon"><span data-l="en">Coming soon</span><span data-l="id">Segera hadir</span></p>
+  </div><dl>
+    <div><dt>Status</dt><dd><span data-l="en">In development</span><span data-l="id">Sedang dibuat</span></dd></div>
+    <div><dt><span data-l="en">Places</span><span data-l="id">Tempat</span></dt><dd><span data-l="en">Java and Kalimantan first</span><span data-l="id">Jawa dan Kalimantan dulu</span></dd></div>
+    <div><dt><span data-l="en">Made with</span><span data-l="id">Dibuat dengan</span></dt><dd><span data-l="en">Godot, AI-assisted</span><span data-l="id">Godot, dibantu AI</span></dd></div>
+  </dl></div>
+  <ol class="strip">
+    <li><img src="img/in_1.webp" width="600" height="800" loading="lazy" alt="An office worker asleep at a desk at midnight"><p><span data-l="en">“Revision 17... due tomorrow morning.”</span><span data-l="id">“Revisi ke-17... deadline besok pagi...”</span></p></li>
+    <li><img src="img/in_2.webp" width="600" height="800" loading="lazy" alt="Asleep on an empty station platform"><p><span data-l="en">“I'll close my eyes for five minutes.”</span><span data-l="id">“Merem lima menit aja...”</span></p></li>
+    <li><img src="img/in_3.webp" width="600" height="800" loading="lazy" alt="A ghostly train conductor holds out a ticket"><p><span data-l="en">“Ticket, please. Going... home?”</span><span data-l="id">“Tiketnya, Kak. Tujuan... pulang?”</span></p></li>
+    <li><img src="img/in_4.webp" width="600" height="800" loading="lazy" alt="Awake in a muddy rice field, holding up a phone with no signal"><p><span data-l="en">“A rice field?! Where am I?!”</span><span data-l="id">“Sawah?! Ini di mana?!”</span></p></li>
+  </ol>
 </article>
 </main>
 
